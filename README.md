@@ -14,6 +14,7 @@
 
   <p>
     <a href="https://github.com/pigeon-studios-uk/pigeon-no-weapons-in-vehicles/releases/latest"><strong>Download</strong></a> ·
+    <a href="https://pigeonstudios.co.uk/free/pigeon-no-weapons-in-vehicles/">Website</a> ·
     <a href="#installation">Install</a> ·
     <a href="#choosing-vehicles">Choose vehicles</a> ·
     <a href="CHANGELOG.md">Changelog</a> ·
